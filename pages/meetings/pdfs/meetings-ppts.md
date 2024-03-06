@@ -1,5 +1,5 @@
 ## Meeting pdfs
 
-- [Meeting 1](./meeting-1.pdf)
-- [Meeting 2](./meeting-2.pdf)
-- [Meeting 3](./meeting-3.pdf)
+- [Meeting 1](https://www.github.com/nikolasfil/Cybersecurity-Wiki/pages/meetings/pdfs/meeting-1.pdf)
+- [Meeting 2](https://www.github.com/nikolasfil/Cybersecurity-Wiki/pages/meetings/pdfs/meeting-2.pdf)
+- [Meeting 3](https://www.github.com/nikolasfil/Cybersecurity-Wiki/pages/meetings/pdfs/meeting-3.pdf)
