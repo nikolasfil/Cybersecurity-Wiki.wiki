@@ -4,4 +4,4 @@ This is a collective of resources and material used for ctf and the Cybersecurit
 
 ## Index
 
-[Youtube Resources](pages/resources/resources-youtube.md)
+[Youtube Resources](./resources-youtube.md)
