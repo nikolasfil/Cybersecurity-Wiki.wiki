@@ -7,3 +7,5 @@ This is a collective of resources and material used for ctf and the Cybersecurit
 [Youtube Resources](./resources-youtube.md)
 
 [Meeting pdfs](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/meetings-ppts)
+
+[Meeting Preparations](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/meeting-preparations)
