@@ -1,1 +1,1 @@
-[Home](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/Home.md)
+[Home](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki)
