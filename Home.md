@@ -10,6 +10,6 @@ This is a collective of resources and material used for ctf and the Cybersecurit
 
 [Meeting Preparations](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/meeting-preparations)
 
-[Sites to practice](./practice-sites.md)
+[Sites to practice](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/practice-sites)
 
-[Books](./resources/resource-books.md)
+[Books](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/resource-books)
