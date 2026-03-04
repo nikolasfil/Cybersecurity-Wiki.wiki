@@ -4,6 +4,6 @@
 Under the IEEE Student Branch, University of Patras 
 
 
-[[sg-meetings-ppts | IEEE Cybersecurity SG Meeting Presentations]]
+[[ IEEE Cybersecurity SG Meeting Presentations| sg-meetings-ppts]]
 
-[[sg-meeting-preparations | Meeting Preparations]]
+[[ Meeting Preparations| sg-meeting-preparations]]

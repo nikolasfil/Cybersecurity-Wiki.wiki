@@ -2,7 +2,7 @@
 
 [[Youtube Resources|resources-youtube]]
 
-[[Linux Resources|resources-linux]]
+[[Linux Resources|resource-linux]]
 
 [[Sites to practice|practice-sites]]
 
