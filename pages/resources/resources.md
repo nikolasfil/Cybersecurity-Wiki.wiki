@@ -1,9 +1,9 @@
 ## Resources
 
-[[resources-youtube|Youtube Resources]]
+[[Youtube Resources|resources-youtube]]
 
-[[resources-linux|Linux Resources]]
+[[Linux Resources|resources-linux]]
 
-[[practice-sites|Sites to practice]]
+[[Sites to practice|practice-sites]]
 
-[[resource-books|Books]]
+[[Books|resource-books]]
