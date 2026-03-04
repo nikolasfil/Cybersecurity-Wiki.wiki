@@ -1,27 +1,27 @@
 
 - **ctf**
 	- **ctflearn**
-		- [ctflearn-challenges](ctf/ctflearn/ctflearn-challenges)
+		- [[ctflearn-challenges]]
 - **HTB**
 	- **meetups**
 		- **meetings**
-			- [meetup-01-introduction](HTB/meetups/meetings/meetup-01-introduction)
+			- [[meetup-01-introduction]]
 - **IEEE_Cybersecurity_SG**
 	- **meetings**
 		- **preparation**
-			- [sg-meeting-2](IEEE_Cybersecurity_SG/meetings/preparation/sg-meeting-2)
-			- [sg-meeting-3](IEEE_Cybersecurity_SG/meetings/preparation/sg-meeting-3)
-			- [sg-meeting-2025-12-08-event](IEEE_Cybersecurity_SG/meetings/preparation/sg-meeting-2025-12-08-event)
-			- [sg-meeting-preparations](IEEE_Cybersecurity_SG/meetings/preparation/sg-meeting-preparations)
-		- [sg-meetings-ppts](IEEE_Cybersecurity_SG/meetings/sg-meetings-ppts)
+			- [[sg-meeting-2]]
+			- [[sg-meeting-3]]
+			- [[sg-meeting-2025-12-08-event]]
+			- [[sg-meeting-preparations]]
+		- [[sg-meetings-ppts]]
 - **resources**
-	- [practice-sites](resources/practice-sites)
-	- [resource-books](resources/resource-books)
-	- [resource-linux](resources/resource-linux)
-	- [resources-youtube](resources/resources-youtube)
+	- [[practice-sites]]
+	- [[resource-books]]
+	- [[resource-linux]]
+	- [[resources-youtube]]
 - **tools**
-	- [tool-obsidian](tools/tool-obsidian)
-	- [tools-in-ctf](tools/tools-in-ctf)
+	- [[tool-obsidian]]
+	- [[tools-in-ctf]]
 - **tryhackme**
-	- [tryhackme-rooms](tryhackme/tryhackme-rooms)
+	- [[tryhackme-rooms]]
 
