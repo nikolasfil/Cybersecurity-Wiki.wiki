@@ -6,6 +6,6 @@ This is a collective of resources and material used for workshops, events and me
 
 [[resources | Resources ]]
 
-[[WORK/Projects/Hacking-Group/HTB/meetups/meetups]]
+[[meetups | HTB Meetups Patra ]]
 
 
