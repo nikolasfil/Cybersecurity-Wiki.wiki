@@ -3,9 +3,8 @@
 	- **ctflearn**
 		- [[ctflearn-challenges]]
 - **HTB**
-	- **meetups**
-		- **meetings**
-			- [[meetup-01-introduction]]
+	- **meetings**
+		- [[meetup-01-introduction]]
 - **IEEE_Cybersecurity_SG**
 	- **meetings**
 		- **preparation**
