@@ -4,9 +4,9 @@ This is a collective of resources and material used for workshops, events and me
 
 ## Index
 
-[[resources|Resources ]]
+[[Resources | resources ]]
 
-[[htb-meetups|HTB Meetups Patra ]]
+[[HTB Meetups Patra | htb-meetups ]]
 
 General tree File
 [[pages]]
