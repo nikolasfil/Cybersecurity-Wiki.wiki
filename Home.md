@@ -18,4 +18,5 @@ Nikolas Filippatos, organizer of the [Hack The Box Meetup in Patras](https://www
 
 [[CTFlearn challenges | ctflearn-challenges]]
 
-Full page tree: [[pages]]
+Full page tree: [[pages | pages]]
+
