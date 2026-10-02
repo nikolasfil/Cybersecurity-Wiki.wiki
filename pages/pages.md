@@ -1,11 +1,16 @@
-
-- **ctf**
-	- **ctflearn**
-		- [[ctflearn-challenges]]
+- **Events**
+	- **EESTEC**
+		- **Academy-2026**
+			- [[eestec-event-connected-preparation]]
 - **HTB**
+	- [[HTB]]
 	- **meetings**
+		- [[meetup-meetings]]
 		- [[meetup-01-introduction]]
+		- [[meetup-02]]
+		- [[meetup-03]]
 - **IEEE_Cybersecurity_SG**
+	- [[IEEE_Cybersecurity_SG]]
 	- **meetings**
 		- **preparation**
 			- [[sg-meeting-2]]
@@ -13,7 +18,11 @@
 			- [[sg-meeting-2025-12-08-event]]
 			- [[sg-meeting-preparations]]
 		- [[sg-meetings-ppts]]
+- **ctf**
+	- **ctflearn**
+		- [[ctflearn-challenges]]
 - **resources**
+	- [[resources]]
 	- [[practice-sites]]
 	- [[resource-books]]
 	- [[resource-linux]]
@@ -21,6 +30,3 @@
 - **tools**
 	- [[tool-obsidian]]
 	- [[tools-in-ctf]]
-- **tryhackme**
-	- [[tryhackme-rooms]]
-
