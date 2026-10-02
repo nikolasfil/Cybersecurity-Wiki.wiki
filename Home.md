@@ -6,7 +6,7 @@ This is a collective of resources and material used for workshops, events and me
 
 [[Resources | resources ]]
 
-[[HTB Meetups Patra | htb-meetups ]]
+[[HTB Meetups Patra | meetup-meetings ]]
 
 General tree File
 [[pages]]
