@@ -1,25 +1,20 @@
 ## Linux System Install
 
-Εφοσον δεν εχετε καποιο Linux distribution ως Main συστημα , η καλύτερη επιλογή είναι να στησετε ενα Virtual Machine.
+If you don't have Linux as your main system, the best option is to set up a Virtual Machine.
 
-Θα προτεινα να στησετε ενα Parrot Os Security ή ενα Kali linux.
+I'd recommend Parrot OS Security or Kali Linux. They're similar distributions, but Parrot is lighter and comes with more tools.
 
-Ειναι και τα δυο παρομοια distributions , απλως το Parrot ειναι πιο ελαφρυ και εχει περισσοτερα εργαλεια .
+For Virtual Machines you can use [virtualbox](https://www.virtualbox.org), [vmware](https://www.vmware.com/) or [qemu](https://www.qemu.org).
 
-Για Virtual Machines μπορείτε να χρησιμοποιήσετε  [virtualbox](https://www.virtualbox.org) , [vmware](https://www.vmware.com/) ή [qemu](https://www.qemu.org) 
-
-Οδηγοι για να στησετε το Virtual box :
+Guides for setting up VirtualBox:
 
 - [medium.com guide](https://medium.com/@.Qubit/how-to-install-parrot-security-os-on-virtualbox-3904d7cf72ad)
 - [geeksforgeeks guide](https://www.geeksforgeeks.org/how-to-install-parrot-os-in-virtualbox/)
 - [kali linux in virtual box yt guide](https://www.youtube.com/watch?v=l0JgWilK6ok)
 
-Πολυ σημαντικο ! Υπαρχουν Δυο editions του Parrot os : Home edition και **Security Edition**
-Με το Security Edition θα εγκατασταθουν ολα τα εργαλεια που χρειαζομαστε .
+Important: there are two editions of Parrot OS: Home edition and **Security Edition**. The Security Edition comes with all the tools we need already installed.
 
 [Parrot Iso](https://www.parrotsec.org/download/)
 [Kali Linux iso](https://www.kali.org/get-kali/)
 
-
-Φυσικα και μπορειτε να φτιαξετε ενα machine με καποιο αλλο distribution των Linux και να κατεβαζετε καθε φορα τα εργαλεια που χρειαζονται , απλως με το Parrot ειναι πιο απλη διαδικασια μια και καλη.
-
+You can of course set up a machine with any other Linux distribution and install the tools as you need them, it's just more work than starting from Parrot.

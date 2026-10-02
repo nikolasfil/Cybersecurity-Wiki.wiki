@@ -1,5 +1,5 @@
 ## Meeting Preparations
 
-- [2nd Meeting](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/2-meeting)
-- [3rd Meeting](https://github.com/nikolasfil/Cybersecurity-Wiki/wiki/3-meeting)
--
+- [[2nd Meeting|sg-meeting-2]]
+- [[3rd Meeting|sg-meeting-3]]
+- [[4th Meeting|sg-meeting-2025-12-08-event]]

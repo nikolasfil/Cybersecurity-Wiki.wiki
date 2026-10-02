@@ -4,7 +4,7 @@ date: 2026-05-22
 
 ## Pre Meeting Preparations 
 
-Be adviced that you should come with a suitable environment set up. The internet won't be able to handle downloading large files. 
+Be advised that you should come with a suitable environment set up. The internet won't be able to handle downloading large files. 
 
 [[resource-linux]]
 
@@ -23,11 +23,10 @@ Machines
 
 ---
 
-## Meeting 
+## Meeting
 
+Agenda was:
 
-
-### Machines
-
-
-
+1. Tools demo and a live walkthrough of a vulnerable machine.
+2. Social engineering and malware talk by Vaios Karastathis - how social engineering gets combined with malicious payloads, with a focus on awareness and defense.
+3. Collaborative hacking on machines/challenges in small groups.
