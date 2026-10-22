@@ -44,7 +44,7 @@ During the meeting we will go through Ignition and Kobold, so it helps to have t
 - [SecLists](https://github.com/danielmiessler/SecLists) (wordlists)
 - Netcat (`nc`) and `curl`
 
-A longer list is in [[Tools for security|tools-for-security]].
+You can find a very long list is in [[Tools for security|tools-for-security]] for tools used in Cybersecurity. 
 
 ---
 
