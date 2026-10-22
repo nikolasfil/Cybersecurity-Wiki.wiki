@@ -2,7 +2,7 @@
 date: 2026-10-22
 ---
 
-The third Hack The Box Meetup in Patras, timed for the start of the academic year. Supported by [ISSG](https://issg.gr) and the [Dept. of ECE, University of Patras](https://ece.upatras.gr).
+The third Hack The Box Meetup in Patras is here, just in time for the start of the academic year. Supported by [ISSG](https://issg.gr) and the [Dept. of ECE, University of Patras](https://ece.upatras.gr).
 
 ## Location
 
@@ -15,7 +15,7 @@ Same as last time:
 1. Tools demo and a live walkthrough of a vulnerable machine.
 2. Collaborative hacking - selected challenges and machines with scalable difficulty, in teams.
 
-Hands-on lab access needs sign-up beforehand.
+_Hands-on lab access needs sign-up beforehand. So sign up on [hackthebox.com](https://www.hackthebox.com)_
 
 ## Pre Meeting Preparations 
 
@@ -31,10 +31,20 @@ Academy
 - [Linux Fundamentals](https://academy.hackthebox.com/app/module/18)
 - [Setting up](https://academy.hackthebox.com/app/module/87)
 
-Machines 
-- [Cap](https://app.hackthebox.com/machines/Cap)
-- [TwoMillion](https://app.hackthebox.com/machines/TwoMillion)
-- TBD more 
+Machines (Very Easy)
+- [Meow](https://app.hackthebox.com/machines/Meow)
+- [Preignition](https://app.hackthebox.com/machines/Preignition)
+
+Tools 
+
+During the meeting we will go through Ignition and Kobold, so it helps to have these installed beforehand:
+- [Nmap](https://nmap.org/)
+- [Gobuster](https://github.com/OJ/gobuster)
+- [ffuf](https://github.com/ffuf/ffuf)
+- [SecLists](https://github.com/danielmiessler/SecLists) (wordlists)
+- Netcat (`nc`) and `curl`
+
+A longer list is in [[Tools for security|tools-for-security]].
 
 ---
 
